@@ -1,6 +1,4 @@
-# Callisto — Limbus Company: The Ring Finger
-
-**Callisto** is an unofficial Minecraft mod inspired by *Limbus Company*. It brings the Ring Finger's Callisto, his weapon **Tibia**, and a set of combat abilities and Ring Finger-themed entities into Minecraft.
+**Callisto-LimbusCompany** is an unofficial Minecraft mod inspired by *Limbus Company*. It brings the Ring Finger's Callisto, his weapon **Tibia**, and a set of combat abilities and Ring Finger-themed entities into Minecraft.
 
 | | |
 |---|---|
