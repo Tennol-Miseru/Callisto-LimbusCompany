@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "com.miseru.callisto.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MobEntityAccessor",
+    "MiniCreeperExplosionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "callisto.refmap.json",
+  "client": [
+    "client.MinecraftClientAttackMixin", "client.SpotlightKeyMixin",
+    "client.BipedEntityModelTibiaMixin",
+    "client.HeldItemRendererRedThreadMixin",
+    "client.PlayerEntityModelTibiaMixin", "client.ModelPartElbowMixin",
+    "client.LivingEntityRendererImpalementMixin"
+  ]
+}

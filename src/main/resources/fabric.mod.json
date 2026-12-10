@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "callisto",
+  "version": "${version}",
+  "name": "Callisto-limbuscompany",
+  "description": "让我们一起欣赏人体派美学吧！",
+  "icon": "assets/callisto/icon.png",
+  "authors": [
+    "Miseru"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.miseru.callisto.MiseruMod"
+    ],
+    "client": [
+      "com.miseru.callisto.MiseruClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": ">=4.9.3"
+  },
+  "mixins": [
+    "callisto.mixins.json"
+  ],
+  "suggests": {
+    "player_animation_library": ">=1.1.6",
+    "fp_pal": "*"
+  },
+  "license": "All-Rights-Reserved"
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "callisto:block/ring_finger_body_pie_artwork"
+    },
+    "facing=east": {
+      "model": "callisto:block/ring_finger_body_pie_artwork",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "callisto:block/ring_finger_body_pie_artwork",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "callisto:block/ring_finger_body_pie_artwork",
+      "y": 270
+    }
+  }
+}

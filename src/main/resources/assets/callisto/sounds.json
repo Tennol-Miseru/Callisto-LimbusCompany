@@ -1,0 +1,239 @@
+{
+  "voice_9sv_bat15_01": {
+    "sounds": [
+      {
+        "name": "callisto:voice/9sv_bat15_01",
+        "stream": true
+      }
+    ]
+  },
+  "voice_human_theatre_1": {
+    "sounds": [
+      {
+        "name": "callisto:voice/human_theatre_1",
+        "stream": true
+      }
+    ]
+  },
+  "voice_human_theatre_2": {
+    "sounds": [
+      {
+        "name": "callisto:voice/human_theatre_2",
+        "stream": true
+      }
+    ]
+  },
+  "voice_effort_1": {
+    "sounds": [
+      {
+        "name": "callisto:voice/effort_1",
+        "stream": false
+      }
+    ]
+  },
+  "voice_effort_2": {
+    "sounds": [
+      {
+        "name": "callisto:voice/effort_2",
+        "stream": false
+      }
+    ]
+  },
+  "voice_effort_3": {
+    "sounds": [
+      {
+        "name": "callisto:voice/effort_3",
+        "stream": false
+      }
+    ]
+  },
+  "voice_effort_4": {
+    "sounds": [
+      {
+        "name": "callisto:voice/effort_4",
+        "stream": false
+      }
+    ]
+  },
+  "voice_effort_5": {
+    "sounds": [
+      {
+        "name": "callisto:voice/effort_5",
+        "stream": false
+      }
+    ]
+  },
+  "voice_effort_6": {
+    "sounds": [
+      {
+        "name": "callisto:voice/effort_6",
+        "stream": false
+      }
+    ]
+  },
+  "voice_red_thread": {
+    "sounds": [
+      {
+        "name": "callisto:voice/red_thread",
+        "stream": true
+      }
+    ]
+  },
+  "voice_attack_effort_2": {
+    "sounds": [
+      {
+        "name": "callisto:voice/attack_effort_2",
+        "stream": false
+      }
+    ]
+  },
+  "voice_attack_grunt": {
+    "sounds": [
+      {
+        "name": "callisto:voice/attack_grunt",
+        "stream": false
+      }
+    ]
+  },
+  "voice_combo_ultimate_a": {
+    "sounds": [
+      {
+        "name": "callisto:voice/combo_ultimate_a",
+        "stream": true
+      }
+    ]
+  },
+  "voice_combo_ultimate_b": {
+    "sounds": [
+      {
+        "name": "callisto:voice/combo_ultimate_b",
+        "stream": true
+      }
+    ]
+  },
+  "voice_combo_ultimate_c": {
+    "sounds": [
+      {
+        "name": "callisto:voice/combo_ultimate_c",
+        "stream": true
+      }
+    ]
+  },
+  "voice_summon_wave_1": {
+    "sounds": [
+      {
+        "name": "callisto:voice/summon_wave_1",
+        "stream": true
+      }
+    ]
+  },
+  "voice_summon_wave_2": {
+    "sounds": [
+      {
+        "name": "callisto:voice/summon_wave_2",
+        "stream": true
+      }
+    ]
+  },
+  "voice_summon_wave_3": {
+    "sounds": [
+      {
+        "name": "callisto:voice/summon_wave_3",
+        "stream": true
+      }
+    ]
+  },
+  "weapon_slam_1": {
+    "sounds": [
+      {
+        "name": "callisto:weapon/slam_1",
+        "stream": false
+      }
+    ]
+  },
+  "weapon_slam_2": {
+    "sounds": [
+      {
+        "name": "callisto:weapon/slam_2",
+        "stream": false
+      }
+    ]
+  },
+  "weapon_slash_1": {
+    "sounds": [
+      {
+        "name": "callisto:weapon/slash_1",
+        "stream": false
+      }
+    ]
+  },
+  "weapon_slash_2": {
+    "sounds": [
+      {
+        "name": "callisto:weapon/slash_2",
+        "stream": false
+      }
+    ]
+  },
+  "weapon_slash_3": {
+    "sounds": [
+      {
+        "name": "callisto:weapon/slash_3",
+        "stream": false
+      }
+    ]
+  },
+  "weapon_expand": {
+    "sounds": [
+      {
+        "name": "callisto:weapon/expand",
+        "stream": false
+      }
+    ]
+  },
+  "weapon_expand_strong": {
+    "sounds": [
+      {
+        "name": "callisto:weapon/expand_strong",
+        "stream": false
+      }
+    ]
+  },
+  "weapon_heavy_slash": {
+    "sounds": [
+      {
+        "name": "callisto:weapon/heavy_slash",
+        "stream": false
+      }
+    ]
+  },
+  "weapon_bone_spike_red_thread": {
+    "sounds": [
+      {
+        "name": "callisto:weapon/bone_spike_red_thread",
+        "stream": false
+      }
+    ]
+  },
+  "weapon_bone_spike_human_theatre": {
+    "sounds": [
+      {
+        "name": "callisto:weapon/bone_spike_human_theatre",
+        "stream": false
+      }
+    ]
+  },
+  "voice_hat_startled": {
+    "sounds": [
+      {
+        "name": "callisto:voice/hat_startled",
+        "stream": true
+      }
+    ]
+  },
+  "spotlight": {
+    "sounds": [
+      "callisto:weapon/spotlight"
+    ]
+  }
+}

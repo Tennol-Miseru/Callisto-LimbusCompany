@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "callisto:tibia"
+    },
+    {
+      "tag": "callisto:meats"
+    }
+  ],
+  "result": {
+    "id": "callisto:ring_finger_body_pie_artwork",
+    "count": 1
+  }
+}
